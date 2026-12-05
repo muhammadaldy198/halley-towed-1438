@@ -14,5 +14,6 @@ def main() -> None:
     output.write_text(ENTRY + "\n", encoding="utf-8")
 
 
+# Direct execution starts here.
 if __name__ == "__main__":
     main()
